@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Transkrip {{ transcript.student.nim }}</title>
+<style>
+@page {size:A4; margin:18mm} *{box-sizing:border-box} body{font-family:Georgia,serif;color:#17324f;margin:0;background:#edf2f7}.sheet{max-width:850px;margin:24px auto;padding:40px;background:white}header{display:flex;gap:20px;align-items:center;border-bottom:3px double #17324f;padding-bottom:15px}header svg{flex-shrink:0}h1{text-align:center;font-size:23px;letter-spacing:2px;margin:28px 0}h2{font-size:15px;margin-top:24px}dl{display:grid;grid-template-columns:130px 1fr;gap:7px}dd{margin:0}table{border-collapse:collapse;width:100%;font:12px Arial,sans-serif}th,td{border:1px solid #b8c3ce;padding:9px;text-align:left}th{background:#17324f;color:white}tr{break-inside:avoid}thead{display:table-header-group}.summary{border:1px solid #b8c3ce;padding:16px;margin-top:24px}.note,footer{font-size:11px;color:#566679}.signature{margin:30px 0;break-inside:avoid}.sign-space{height:65px}.toolbar{display:flex;gap:16px;margin-bottom:24px}a,button{color:#17324f}footer{border-top:1px solid #b8c3ce;padding-top:10px}@media print{body{background:white}.sheet{margin:0;padding:0;max-width:none}.toolbar{display:none}h2{break-after:avoid}}@media(max-width:600px){.sheet{padding:16px;margin:0}table{font-size:10px}th,td{padding:5px}dl{grid-template-columns:100px 1fr}}
+</style></head><body><main class="sheet">
+<div class="toolbar"><button onclick="window.print()">Cetak</button><a href="/download-transcript/{{ transcript.student.nim }}">Unduh PDF</a><a href="/transcript">Kembali</a></div>
+<header>{{ logo_svg|safe }}<div><strong>{{ campus }}</strong><br>{{ faculty }}</div></header>
+<h1>TRANSKRIP AKADEMIK</h1><dl><dt>NIM</dt><dd>{{ transcript.student.nim }}</dd><dt>Nama</dt><dd>{{ transcript.student.name }}</dd><dt>Program Studi</dt><dd>{{ transcript.student.program_study }}</dd><dt>Angkatan</dt><dd>{{ transcript.student.batch_year }}</dd></dl>
+{% for semester in transcript.semesters %}
+<h2>SEMESTER {{ semester.semester }} — IPS {{ '%.2f'|format(semester.ips) }}</h2>
+<table><thead><tr><th>Kode MK</th><th>Nama Mata Kuliah</th><th>SKS</th><th>Nilai</th><th>Mutu</th><th>Status</th></tr></thead><tbody>
+{% for c in semester.courses %}<tr><td>{{ c.course_code }}</td><td>{{ c.course_name }}</td><td>{{ c.sks }}</td><td>{{ c.letter_grade }}</td><td>{{ '%.2f'|format(c.mutu) }}</td><td>{{ 'Lulus' if c.passed else 'Tidak lulus' }}</td></tr>{% endfor %}
+</tbody><tfoot><tr><td colspan="2">SKS lulus semester</td><td>{{ semester.total_sks }}</td><td colspan="3"></td></tr></tfoot></table>{% endfor %}
+<section class="summary"><strong>RINGKASAN AKADEMIK</strong><p>Total SKS lulus (MK unik): {{ transcript.total_sks }}<br>IPK: {{ '%.2f'|format(transcript.ipk) }}<br>Predikat: {{ transcript.graduation_predicate }}</p></section>
+<p class="note">Mutu = SKS × bobot nilai. A=4, B=3, C=2, D=1, E=0. Lulus minimal D. IPK hanya menghitung MK lulus; MK ulang menggunakan nilai tertinggi dan dihitung satu kali untuk total SKS.</p>
+<div class="signature">Mengetahui, Dekan Fakultas<div class="sign-space"></div>{{ dean }}</div>
+<footer>Dicetak: {{ printed_at }}. Logo dan identitas kampus merupakan contoh; sesuaikan sebelum penggunaan resmi.</footer>
+</main></body></html>

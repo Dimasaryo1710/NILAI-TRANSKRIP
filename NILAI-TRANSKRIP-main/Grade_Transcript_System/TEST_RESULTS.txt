@@ -1,0 +1,106 @@
+test_actor_required (test_system.TestAuditValidation.test_actor_required) ... ok
+test_attendance_boundaries (test_system.TestAuditValidation.test_attendance_boundaries) ... ok
+test_audit_values_actor_reason_time (test_system.TestAuditValidation.test_audit_values_actor_reason_time) ... ok
+test_context_reset (test_system.TestAuditValidation.test_context_reset) ... ok
+test_conversion (test_system.TestAuditValidation.test_conversion) ... ok
+test_direct_sql_trigger (test_system.TestAuditValidation.test_direct_sql_trigger) ... ok
+test_foreign_key_rejection (test_system.TestAuditValidation.test_foreign_key_rejection) ... ok
+test_invalid_letter (test_system.TestAuditValidation.test_invalid_letter) ... ok
+test_invalid_semester (test_system.TestAuditValidation.test_invalid_semester) ... ok
+test_low_presence_not_saved (test_system.TestAuditValidation.test_low_presence_not_saved) ... ok
+test_migration_preserves_history (test_system.TestAuditValidation.test_migration_preserves_history) ... ok
+test_multiple_updates (test_system.TestAuditValidation.test_multiple_updates) ... ok
+test_reason_required_unchanged (test_system.TestAuditValidation.test_reason_required_unchanged) ... ok
+test_failed_excluded_sks (test_system.TestCalculations.test_failed_excluded_sks) ... ok
+test_ips_empty (test_system.TestCalculations.test_ips_empty) ... ok
+test_ips_excludes_failed (test_system.TestCalculations.test_ips_excludes_failed) ... ok
+test_ips_filters_semester (test_system.TestCalculations.test_ips_filters_semester) ... ok
+test_missing_student (test_system.TestCalculations.test_missing_student) ... ok
+test_predicate_boundaries (test_system.TestCalculations.test_predicate_boundaries) ... ok
+test_unique_sks_keeps_history (test_system.TestCalculations.test_unique_sks_keeps_history) ... ok
+test_all_a (test_system.TestIPK.test_all_a) ... ok
+test_all_b (test_system.TestIPK.test_all_b) ... ok
+test_all_c (test_system.TestIPK.test_all_c) ... ok
+test_all_e (test_system.TestIPK.test_all_e) ... ok
+test_d_passes (test_system.TestIPK.test_d_passes) ... ok
+test_d_weighted (test_system.TestIPK.test_d_weighted) ... ok
+test_different_semesters (test_system.TestIPK.test_different_semesters) ... ok
+test_e_excluded (test_system.TestIPK.test_e_excluded) ... ok
+test_empty (test_system.TestIPK.test_empty) ... ok
+test_retake_declines (test_system.TestIPK.test_retake_declines) ... ok
+test_retake_equal (test_system.TestIPK.test_retake_equal) ... ok
+test_retake_failed_to_pass (test_system.TestIPK.test_retake_failed_to_pass) ... ok
+test_retake_improves (test_system.TestIPK.test_retake_improves) ... ok
+test_retake_pass_to_failed (test_system.TestIPK.test_retake_pass_to_failed) ... ok
+test_rounding (test_system.TestIPK.test_rounding) ... ok
+test_three_attempts (test_system.TestIPK.test_three_attempts) ... ok
+test_two_repeated_courses (test_system.TestIPK.test_two_repeated_courses) ... ok
+test_weighted (test_system.TestIPK.test_weighted) ... ok
+test_api_edit_audit (test_system.TestWebPDF.test_api_edit_audit) ... ok
+test_api_input_updates_ipk (test_system.TestWebPDF.test_api_input_updates_ipk) ... ok
+test_api_low_presence (test_system.TestWebPDF.test_api_low_presence) ... ok
+test_api_missing_fields (test_system.TestWebPDF.test_api_missing_fields) ... ok
+test_html_escape (test_system.TestWebPDF.test_html_escape) ... ok
+test_html_logo_mutu_summary (test_system.TestWebPDF.test_html_logo_mutu_summary) ... ok
+test_long_course_pdf (test_system.TestWebPDF.test_long_course_pdf) ... ok
+test_missing_transcript_404 (test_system.TestWebPDF.test_missing_transcript_404) ... ok
+test_pages (test_system.TestWebPDF.test_pages) ... ok
+test_pdf_download (test_system.TestWebPDF.test_pdf_download) ... ok
+test_pdf_empty (test_system.TestWebPDF.test_pdf_empty) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.228s
+
+OK
+Database initialized successfully!
+Sample data populated successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
+Database initialized successfully!
